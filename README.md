@@ -1,4 +1,4 @@
-# RANDOMIZATION-AND-CONSTRAINTS-USING-SYSTEMVERILOG-PG_UVM_LAB
+# 1.RANDOMIZATION-AND-CONSTRAINTS-USING-SYSTEMVERILOG-PG_UVM_LAB
 ## EXPERIMENT – 1 RANDOMIZATION AND CONSTRAINTS USING SYSTEMVERILOG
 ## AIM
 To study and implement constrained randomization using SystemVerilog classes and verify the generated randomized values using Synopsys VCS.
